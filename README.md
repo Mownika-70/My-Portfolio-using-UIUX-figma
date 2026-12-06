@@ -8,7 +8,7 @@ A mobile-first personal portfolio designed in Figma, showcasing my data analytic
 
 ## Live Prototype
 
-[View the Figma prototype](https://www.figma.com/proto/7jZuQaWiHRCrTmhPXY3dgw/Portfolio?node-id=1-367&p=f&t=jEPiUshzDpildp9b-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A367)
+[View the Figma Prototype](https://www.figma.com/proto/7jZuQaWiHRCrTmhPXY3dgw/Portfolio?node-id=1-367&p=f&t=jEPiUshzDpildp9b-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A367)
 
 ## Sections
 
